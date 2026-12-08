@@ -2,7 +2,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t border-border">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-1 px-5 py-8 text-sm text-muted-foreground md:flex-row md:justify-between md:px-8">
-        <p>Made by Srikanth Sakri.</p>
+        <p>Built with v0, run from my own terminal</p>
         <a
           href="https://github.com/sakrisrikanth/overlap"
           target="_blank"
@@ -11,7 +11,6 @@ export function SiteFooter() {
         >
           Source code on GitHub
         </a>
-        <p>Free to use and remix.</p>
       </div>
     </footer>
   )
