@@ -10,9 +10,14 @@ export function Hero() {
       </div>
 
       <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:gap-12">
-        <h1 className="font-heading text-5xl font-semibold leading-none tracking-tight text-balance md:text-7xl">
-          One good hour beats five polite emails.
-        </h1>
+        <div className="flex flex-col gap-4">
+          <h1 className="font-heading text-5xl font-semibold leading-none tracking-tight text-balance md:text-7xl">
+            One good hour beats five polite emails.
+          </h1>
+          <p className="text-muted-foreground leading-relaxed text-pretty">
+            {"Now on GitHub. See the code and every change I've made."}
+          </p>
+        </div>
         <div className="flex max-w-sm flex-col gap-3 leading-relaxed md:shrink-0">
           <p>
             Overlap is a meeting planner for teams spread across timezones. Pick a few cities and the page finds the
