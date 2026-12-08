@@ -10,7 +10,8 @@ type Props = {
 
 export function CityToggles({ cities, selectedIds, onToggle }: Props) {
   return (
-    <div role="group" aria-label="Cities" className="flex flex-wrap gap-2">
+    <div className="flex flex-col gap-3">
+    <div role="group" aria-label="Cities" aria-describedby="city-toggle-hint" className="flex flex-wrap gap-2">
       {cities.map((city) => {
         const active = selectedIds.includes(city.id)
         return (
@@ -31,6 +32,10 @@ export function CityToggles({ cities, selectedIds, onToggle }: Props) {
           </button>
         )
       })}
+    </div>
+    <p id="city-toggle-hint" className="text-sm text-muted-foreground">
+      Tap a city to add or remove it.
+    </p>
     </div>
   )
 }
